@@ -1,6 +1,6 @@
 # Spider Flip
 
-We made Spider Flip in Unity for our 2D game class. You play as a spider that can flip between the floor and ceiling. Dodge saws and logs and try to stay alive as long as you can. The longer you last, the higher your score. The game gets faster over time.
+Spider Flip is made in Unity for our 2D game class. You play as a spider that can flip between the floor and ceiling. Dodge saws and logs and try to stay alive as long as you can. The longer you last, the higher your score. The game gets faster over time.
 
 ## How to play
 
