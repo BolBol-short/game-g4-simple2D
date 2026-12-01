@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "game-g4-simple2D.slnx"
+    "dotnet.defaultSolution": "W5-HW-2D-Game.slnx"
 }
