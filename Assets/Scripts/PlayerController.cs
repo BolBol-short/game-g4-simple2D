@@ -3,6 +3,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
+[RequireComponent(typeof(Rigidbody2D), typeof(SpriteRenderer))]
 public class PlayerController : MonoBehaviour
 {
     private Rigidbody2D rb;
@@ -10,7 +11,15 @@ public class PlayerController : MonoBehaviour
 
     void Awake()
     {
-        rb = GetComponent<Rigidbody2D>();
+        if (!TryGetComponent(out rb))
+        {
+            // Keep the player controllable if a scene instance is missing its
+            // serialized body component.
+            rb = gameObject.AddComponent<Rigidbody2D>();
+            rb.gravityScale = 4f;
+            rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezeRotation;
+        }
+
         sr = GetComponent<SpriteRenderer>();
     }
 
