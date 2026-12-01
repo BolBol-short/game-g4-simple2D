@@ -6,6 +6,10 @@
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+.vscode/
 
 # IDE and editor state
 .vs/
