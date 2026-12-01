@@ -1025,6 +1025,14 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1077685499
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1077685496}
+  m_CullTransparentMesh: 1
 --- !u!114 &1077685500
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1038,15 +1046,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lowerLaneY: 0.3
-  upperLaneY: 0.67
---- !u!222 &1077685499
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1077685496}
-  m_CullTransparentMesh: 1
+  upperLaneY: 0.615
 --- !u!1 &1174914169
 GameObject:
   m_ObjectHideFlags: 0
